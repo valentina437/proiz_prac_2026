@@ -1,0 +1,18 @@
+# сырые звонки содержат персональные данные - в репозиторий не кладём
+data/raw/*.parquet
+data/db/raw.sqlite
+data/db/stg.sqlite
+data/db/main.sqlite
+# промежуточные файлы пересчитываются пайплайном
+data/interim/utterances.pkl
+data/interim/calls_meta.pkl
+data/interim/intents.pkl
+data/interim/intents_topics.pkl
+data/interim/intents_llm.pkl
+data/interim/intent_vectors.npy
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
